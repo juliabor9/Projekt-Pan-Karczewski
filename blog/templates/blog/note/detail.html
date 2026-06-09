@@ -1,0 +1,35 @@
+{% extends "blog/base.html" %}
+
+{% block title %}{{ note.title }}{% endblock %}
+
+{% block content %}
+
+<div class="card note-card shadow-sm">
+    <div class="card-body">
+        <h1>{{ note.title }}</h1>
+
+        <p class="text-muted">
+            Autor: {{ note.author }} | Data utworzenia: {{ note.created }}
+        </p>
+
+        <p class="priority">
+            Priorytet: {{ note.get_priority_display }}
+        </p>
+
+        <hr>
+
+        <p>
+            {{ note.body }}
+        </p>
+
+        <a href="{% url 'blog:note_edit' note.id %}" class="btn btn-secondary">
+            Edytuj
+        </a>
+
+        <a href="{% url 'blog:note_list' %}" class="btn btn-secondary btn-sm">
+            Powrot
+        </a>
+    </div>
+</div>
+
+{% endblock %}

@@ -1,0 +1,68 @@
+body {
+    background-color: #f5f7fa;
+}
+
+.navbar {
+    background-color: #355c7d;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
+
+.main-box {
+    background-color: white;
+    border-radius: 16px;
+    padding: 25px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+}
+
+.note-card {
+    border: none;
+    border-left: 6px solid #6c8ebf;
+    border-radius: 14px;
+}
+
+.note-title a {
+    color: #2c3e50;
+    text-decoration: none;
+}
+
+.note-title a:hover {
+    text-decoration: underline;
+}
+
+.priority {
+    font-weight: bold;
+    color: #355c7d;
+}
+
+.footer-info {
+    font-size: 14px;
+    color: #6c757d;
+}
+
+form input,
+form textarea,
+form select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ced4da;
+    border-radius: 8px;
+}
+.btn-custom {
+    background-color: #355c7d;
+    border-color: #355c7d;
+    color: white;
+}
+
+.btn-custom:hover {
+    background-color: #2c4b68;
+    border-color: #2c4b68;
+    color: white;
+}
+.page-link {
+    color: #355c7d;
+}
+
+.page-item.active .page-link {
+    background-color: #355c7d;
+    border-color: #355c7d;
+}
